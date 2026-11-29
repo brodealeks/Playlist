@@ -267,8 +267,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/17019/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/17020/index.m3u8
 #EXTINF:0 group-title="BCU" tvg-rec="0",BCU Family HDR
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/17021/index.m3u8
-#EXTINF:0 group-title="BCU" tvg-id="17022" tvg-logo="http://epg.one/img2/17022.png" tvg-rec="0",Мосфильм. Золотая коллекция +4 HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/17022/index.m3u8
 #EXTINF:0 group-title="BCU" tvg-id="6198" tvg-logo="http://epg.one/img2/6198.png" tvg-rec="0",BCU TruMotion HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/17054/index.m3u8
 #EXTINF:0 group-title="BCU" tvg-id="4766" tvg-logo="http://epg.one/img2/4766.png" tvg-rec="7",BCU Ultra 4K
@@ -286,18 +284,87 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/11046/ind
 #EXTINF:0 group-title="BCU" tvg-id="4768" tvg-logo="http://epg.one/img2/4768.png" tvg-rec="7",BCU Сваты HDR
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/11047/index.m3u8
 
+#EXTINF:0 group-title="Liberty" tvg-id="5516" tvg-logo="http://epg.one/img2/5516.png" tvg-rec="0",Liberty DC FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/15087/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="5517" tvg-logo="http://epg.one/img2/5517.png" tvg-rec="0",Liberty Ужасы 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/15088/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="5518" tvg-logo="http://epg.one/img2/5518.png" tvg-rec="0",Liberty Триллеры 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/15089/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="5519" tvg-logo="http://epg.one/img2/5519.png" tvg-rec="0",Liberty Марвел FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/15090/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="5520" tvg-logo="http://epg.one/img2/5520.png" tvg-rec="0",Liberty Короткометражки FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/15091/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="5521" tvg-logo="http://epg.one/img2/5521.png" tvg-rec="0",Liberty Мелодрамы FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/15095/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="5522" tvg-logo="http://epg.one/img2/5522.png" tvg-rec="0",Liberty Боевики FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/15096/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="5589" tvg-logo="http://epg.one/img2/5589.png" tvg-rec="0",Liberty Кино Микс 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/15110/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="5633" tvg-logo="http://epg.one/img2/5633.png" tvg-rec="0",Liberty Сваты FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/15164/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6057" tvg-logo="http://epg.one/img2/6057.png" tvg-rec="0",Liberty Комедии FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/16054/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6058" tvg-logo="http://epg.one/img2/6058.png" tvg-rec="0",Liberty Сериалы FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/16055/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6056" tvg-logo="http://epg.one/img2/6056.png" tvg-rec="0",Liberty Южный Парк FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/16053/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6179" tvg-logo="http://epg.one/img2/6179.png" tvg-rec="0",Liberty Занавес  HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/17028/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6205" tvg-logo="http://epg.one/img2/6205.png" tvg-rec="0",Liberty Кино ENG 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/17060/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6855" tvg-logo="http://epg.one/img2/6855.png" tvg-rec="0",Liberty Нетфликс 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/19402/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6231" tvg-logo="http://epg.one/img2/6231.png" tvg-rec="0",Liberty РусФильм 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/18046/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6341" tvg-logo="http://epg.one/img2/6341.png" tvg-rec="0",Liberty Куб 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/18161/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6394" tvg-logo="http://epg.one/img2/6394.png" tvg-rec="0",Liberty Семейный 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/18178/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6856" tvg-logo="http://epg.one/img2/6856.png" tvg-rec="0",Liberty Фантастика FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/19403/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6727" tvg-logo="http://epg.one/img2/6727.png" tvg-rec="0",Liberty Турк Фильм 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/19303/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6739" tvg-logo="http://epg.one/img2/6739.png" tvg-rec="0",Liberty Наука FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/19305/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6729" tvg-logo="http://epg.one/img2/6729.png" tvg-rec="0",Liberty МиМ FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/19306/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6730" tvg-logo="http://epg.one/img2/6730.png" tvg-rec="0",Liberty Союз 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/19307/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="7486" tvg-logo="http://epg.one/img2/7486.png" tvg-rec="0",Liberty Планктон FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/20140/index.m3u8
+#EXTINF:0 group-title="Liberty" tvg-id="6731" tvg-logo="http://epg.one/img2/6731.png" tvg-rec="0",Liberty Легенда 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/19308/index.m3u8
 
-
-#EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-logo="https://i.imgur.com/qYObfrG.png" group-title="Музыка",BRIDGE (576p)
-http://178.134.1.158:8081/BRIDGE/index.m3u8
-#EXTINF:-1 tvg-id="BRIDGERock.ru@SD" tvg-logo="https://i.imgur.com/MHuwct2.png" group-title="Музыка",BRIDGE Rock (576p)
-http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+#EXTINF:0 group-title="Музыка" tvg-id="2022" tvg-logo="http://epg.one/img2/2022.png" tvg-rec="7",Bridge Deluxe HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/236/index.m3u8
+#EXTINF:0 group-title="Музыка" tvg-id="2022" tvg-logo="http://epg.one/img2/2022.png" tvg-rec="3",Bridge Deluxe HD orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/9012/index.m3u8
+#EXTINF:0 group-title="Музыка" tvg-id="4373" tvg-logo="http://epg.one/img2/4373.png" tvg-rec="3",Bridge Classic orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/9259/index.m3u8
+#EXTINF:0 group-title="Музыка" tvg-id="151" tvg-logo="http://epg.one/img2/151.png" tvg-rec="7",Bridge TV
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/122/index.m3u8
+#EXTINF:0 group-title="Музыка" tvg-id="151" tvg-logo="http://epg.one/img2/151.png" tvg-rec="3",Bridge TV orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/9253/index.m3u8
+#EXTINF:0 group-title="Музыка" tvg-id="2024" tvg-logo="http://epg.one/img2/2024.png" tvg-rec="7",Bridge Hits
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/711/index.m3u8
+#EXTINF:0 group-title="Музыка" tvg-id="591" tvg-logo="http://epg.one/img2/591.png" tvg-rec="3",Bridge Русский Хит
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/120/index.m3u8
+#EXTINF:0 group-title="Музыка" tvg-id="591" tvg-logo="http://epg.one/img2/591.png" tvg-rec="0",Bridge Русский Хит orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/9176/index.m3u8
+#EXTINF:0 group-title="Музыка" tvg-id="4621" tvg-logo="http://epg.one/img2/4621.png" tvg-rec="0",Bridge Шлягер
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/10038/index.m3u8
+#EXTINF:0 group-title="Музыка" tvg-id="6188" tvg-logo="http://epg.one/img2/6188.png" tvg-rec="0",Bridge Rock
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/17043/index.m3u8
 #EXTINF:-1 tvg-id="EuropaPlusTV.ru@Belarus" tvg-logo="https://i.imgur.com/GLc4qrc.png" group-title="Музыка",Europa Plus TV Belarus (576p)
-http://46.53.200.153:7777/play/EuropaPlus/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/115/index.m3u8
 #EXTINF:-1 tvg-id="FirstMusicChannel.by@SD" tvg-logo="https://i.imgur.com/YdyFJrl.png" group-title="Музыка",First Music Channel (1080p)
 http://rtmp.one.by:1300
 #EXTINF:-1 tvg-id="FirstMusicChannelRussia.by@SD" tvg-logo="https://i.imgur.com/rEo7nR1.png" group-title="Музыка",First Music Channel Russia (1080p)
 http://rtmp.one.by:2300
+#EXTINF:0 group-title="Музыка" tvg-id="680" tvg-logo="http://epg.one/img2/680.png" tvg-rec="3",FON Music orig
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/9178/index.m3u8
+#EXTINF:0 group-title="Музыка" tvg-id="2409" tvg-logo="http://epg.one/img2/2409.png" tvg-rec="7",Music Box Russia
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/2048/index.m3u8
 #EXTINF:-1 tvg-id="KissTV.ro@SD" tvg-logo="https://i.imgur.com/NKfVymH.png" group-title="Музыка",Kiss TV (1080p)
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 #EXTINF:-1 tvg-id="MuzTV.ru@SD" tvg-logo="https://i.imgur.com/BtqrHmz.png" group-title="Музыка",Muz-TV (576p)
