@@ -104,15 +104,43 @@ https://stream8.cinerama.uz/1500/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="nicktoons" tvg-logo="https://itv.uz/logos/nicktoons.png" group-title="Основное",Nicktoons
 https://stream8.cinerama.uz/1502/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Основное",Cartoon Network
-http://45.132.87.69:8080/cartoon_network/index.m3u8
-#EXTINF:-1 group-title="Основное",magic disney
-http://185.76.10.53:8080/srv5/magic_disney/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/143/index.m3u8
 #EXTINF:-1 group-title="Основное",Мульт HD
 http://185.46.16.239:8000/Mir_24
 #EXTINF:-1 group-title="Основное",Карусель
 https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8
 #EXTINF:-1 group-title="Основное" tvg-id="v-gostiax-u-skazki" audio-track="rus", В гостях у сказки HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/737/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="4728" tvg-logo="http://epg.one/img2/4728.png" tvg-rec="7",CineMan Cartoons 90
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/11001/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="4729" tvg-logo="http://epg.one/img2/4729.png" tvg-rec="7",CineMan Cartoons Short
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/11002/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="4730" tvg-logo="http://epg.one/img2/4730.png" tvg-rec="7",CineMan Cartoons Big
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/11003/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="4756" tvg-logo="http://epg.one/img2/4756.png" tvg-rec="7",BCU Kids HDR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/11035/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="4757" tvg-logo="http://epg.one/img2/4757.png" tvg-rec="7",BCU Kids+ HDR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/11036/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="4746" tvg-logo="http://epg.one/img2/4746.png" tvg-rec="7",BCU Мультсериал HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/11025/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="6848" tvg-logo="http://epg.one/img2/6848.png" tvg-rec="0",BCU Little HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/19425/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="6185" tvg-logo="http://epg.one/img2/6185.png" tvg-rec="0",BCU Kids 4K
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/17023/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="5133" tvg-logo="http://epg.one/img2/5133.png" tvg-rec="0",MM USSR Мультфильм HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/13020/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="5548" tvg-logo="http://epg.one/img2/5548.png" tvg-rec="0",Liberty Пиксар FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/15092/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="5549" tvg-logo="http://epg.one/img2/5549.png" tvg-rec="0",Liberty Дисней FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/15093/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="5590" tvg-logo="http://epg.one/img2/5590.png" tvg-rec="0",Liberty Симпсоны FHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/15111/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="6128" tvg-logo="http://epg.one/img2/6128.png" tvg-rec="0",Fresh Kids
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/19288/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="6251" tvg-logo="http://epg.one/img2/6251.png" tvg-rec="0",Magic Disney HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/18064/index.m3u8
+#EXTINF:0 group-title="Основное" tvg-id="5129" tvg-logo="http://epg.one/img2/5129.png" tvg-rec="0",MM Tom and Jerry HD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QF4F4XRW79PBHM/13016/index.m3u8
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://iptvx.one/picons/rossia-24.png" group-title="Основное",Россия 24 HD
 http://91.210.192.13:1000/russia-24
 #EXTINF:-1 tvg-id="kultura" tvg-logo="https://iptvx.one/picons/kultura.png" group-title="Основное",Россия К HD
