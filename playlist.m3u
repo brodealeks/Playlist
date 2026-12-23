@@ -112,6 +112,8 @@ http://185.46.16.239:8000/Mir_24
 #EXTINF:-1 group-title="Основное",Карусель
 https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8
 
+#EXTINF:-1 group-title="Основное", Disney
+https://kinowalk.hopto.org/kanaldisneyonline_live
 
 
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://iptvx.one/picons/rossia-24.png" group-title="Основное",Россия 24 HD
