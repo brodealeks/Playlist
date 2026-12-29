@@ -28,9 +28,9 @@ http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
 #EXTINF:-1 group-title="Основное",Красная линия
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 group-title="Основное",Перец
-https://fs.uplink.kz/perec/mono.m3u8?token=onlinetv2
+http://91.205.196.18:8000/play/a01d
 #EXTINF:-1 group-title="Основное",Домашний
-http://31.131.141.195:8000/play/a001/index.m3u8
+http://91.205.196.18:8000/play/a01b
 #EXTINF:-1 group-title="Основное",Пятый канал
 http://94.250.255.172/ptv/vitrina/ch.php?id=aHR0cHM6Ly9tZWRpYS5tZWRpYXZpdHJpbmEucnUvYmFsYW5jZXIvdjEvdHY1LzV0di9zdHJlYW1zLmpzb24=
 #EXTINF:-1 group-title="Основное",Золотая коллекция
@@ -38,7 +38,7 @@ http://s2.00x00.es/10208/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Основное" audio-track="rus", Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Основное",Пятница
-http://185.46.16.239:8000/Pyatnitsa
+http://91.205.196.18:8000/play/a01a
 #EXTINF:-1 tvg-id="ntv-mir" tvg-logo="https://iptvx.one/picons/ntv-mir.png" group-title="Основное",НТВ-Мир
 https://streaming.televizor-24-tochka.ru/live/213.m3u8
 #EXTINF:-1 tvg-id="ntv-serial" tvg-logo="https://iptvx.one/picons/ntv-serial.png" group-title="Основное",НТВ Сериал
@@ -50,13 +50,13 @@ https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=378
 #EXTINF:-1 tvg-id="MoskvaDoveriye.ru@SD" tvg-logo="https://i.imgur.com/QDqDQzt.png" group-title="Основное",Москва Доверие 
 https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 #EXTINF:-1 group-title="Основное",СТС HD
-http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+http://91.205.196.18:8000/play/a019
 #EXTINF:-1 tvg-id="tnt" tvg-logo="https://iptvx.one/picons/tnt.png" group-title="Основное",ТНТ HD
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=M9H6z-O74nqbdC30HqutIw&e=2070623480&scheme=https
 #EXTINF:-1 tvg-id="tnt4" tvg-logo="https://iptvx.one/picons/tnt4.png" group-title="Основное",ТНТ4 HD
 https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=zhnm9INH7ysOhS2LQStm2A&e=2070623480&scheme=https
 #EXTINF:-1 group-title="Основное",ТВ-3
-http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+http://91.205.196.18:8000/play/a02p
 #EXTINF:-1 tvg-id="solnce" tvg-logo="https://iptvx.one/picons/solnce.png" group-title="Основное",Солнце
 https://tv.mediacdn.ru/live/solntse/playlist_3000k.m3u8
 #EXTINF:-1 tvg-id="360.ru@SD" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="Основное",360°
@@ -66,7 +66,7 @@ https://tsv.md/stream/hls/tsv-online/index.m3u8
 #EXTINF:-1 group-title="Основное",Viju TV1000 Русское
 https://stream8.cinerama.uz/1059/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="viju TV1000 HD" group-title="Основное"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8048/video-${start}-${duration}.m3u8?token=EHFHvNjTwqcqsiKN" timeshift="7", viju TV1000 HD
-http://s2.00x00.es/10102/index.m3u8?token=0C0BB8C458E3
+http://91.205.196.18:8000/play/a02j
 #EXTINF:-1 group-title="Основное",Viju TV1000 Action
 http://s2.00x00.es/10104/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Основное",Viju+ Premiere
@@ -77,20 +77,22 @@ https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
 #EXTINF:-1 group-title="Основное" tvg-rec="7" timeshift="7",Viju+ Serial
 http://s2.00x00.es/10121/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 group-title="Основное",Наше Новое кино
+http://91.205.196.18:8000/play/a03k
 #EXTINF:-1 group-title="Основное",Кинопремьера HD
-https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
+http://91.205.196.18:8000/play/a02m
 #EXTINF:-1 group-title="Основное",Кинокомедия
 http://s2.00x00.es/10134/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Основное",Мужское Кино
-http://s2.00x00.es/10181/index.m3u8?token=0C0BB8C458E3
+http://91.205.196.18:8000/play/a02n
 #EXTINF:-1 group-title="Основное",Родное кино
 http://s2.00x00.es/10170/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Основное",Кинохит HD
 http://s2.00x00.es/10143/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Основное" tvg-rec="7" timeshift="7",Индийское кино
-http://s2.00x00.es/10133/index.m3u8?token=0C0BB8C458E3
+http://91.205.196.18:8000/play/a02q
 #EXTINF:-1 group-title="Основное" tvg-rec="7" timeshift="7",Киномикс
-http://s2.00x00.es/10137/index.m3u8?token=0C0BB8C458E3
+http://91.205.196.18:8000/play/a02k
 #EXTINF:-1 group-title="Основное" tvg-rec="7" timeshift="7",Киносвидание
 http://s2.00x00.es/10138/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Основное" tvg-rec="7" timeshift="7",Киносемья
@@ -142,138 +144,6 @@ https://stream8.cinerama.uz/1045/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Основное" tvg-rec="7" timeshift="7",Viju History
 https://stream8.cinerama.uz/1046/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-name="VeleS 60FPS" group-title="Основное",VeleS 60FPS
-http://s2.00x00.es/10322/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Киноплёнка" group-title="Основное",VeleS Киноплёнка
-http://s2.00x00.es/10323/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Киносерия" group-title="Основное",VeleS Киносерия
-http://s2.00x00.es/10324/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Premiere" group-title="Основное",VeleS Premiere
-http://s2.00x00.es/10325/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Страшное" group-title="Основное",VeleS Страшное
-http://s2.00x00.es/10326/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS СССР" group-title="Основное",VeleS СССР
-http://s2.00x00.es/10327/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Movie Hits" group-title="Основное",VeleS Movie Hits
-http://s2.00x00.es/10328/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="VeleS Криминальный" group-title="Основное",VeleS Криминальный
-http://s2.00x00.es/10329/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Premiere Ultra 4K" group-title="Основное",BCU Premiere Ultra 4K
-http://s2.00x00.es/10330/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Ultra 4K" group-title="Основное",BCU Ultra 4K
-http://s2.00x00.es/10331/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Kinozakaz Premiere 4K" group-title="Основное",BCU Kinozakaz Premiere 4K
-http://s2.00x00.es/10332/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name=" BCU Кинозал Premiere 1 HD" group-title="Основное", BCU Кинозал Premiere 1 HD
-http://s2.00x00.es/10333/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name=" BCU Кинозал Premiere 2 HD" group-title="Основное", BCU Кинозал Premiere 2 HD
-http://s2.00x00.es/10334/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name=" BCU Кинозал Premiere 3 HD" group-title="Основное", BCU Кинозал Premiere 3 HD
-http://s2.00x00.es/10335/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Fantastic HD" group-title="Основное",BCU Fantastic HD
-http://s2.00x00.es/10336/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Marvel" group-title="Основное",BCU Marvel
-http://s2.00x00.es/10337/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Premiere HD" group-title="Основное",BCU Premiere HD
-http://s2.00x00.es/10338/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Russian HD" group-title="Основное",BCU Russian HD
-http://s2.00x00.es/10339/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Comedy HD" group-title="Основное",BCU Comedy HD
-http://s2.00x00.es/10340/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Cinema HD" group-title="Основное",BCU Cinema HD
-http://s2.00x00.es/10341/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Cinema+ HD" group-title="Основное",BCU Cinema+ HD
-http://s2.00x00.es/10342/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Catastrophe HD" group-title="Основное",BCU Catastrophe HD
-http://s2.00x00.es/10343/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Action HD" group-title="Основное",BCU Action HD
-http://s2.00x00.es/10344/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU STARS HD" group-title="Основное",BCU STARS HD
-http://s2.00x00.es/10345/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU FilMystic HD" group-title="Основное",BCU FilMystic HD
-http://s2.00x00.es/10346/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU History HD" group-title="Основное",BCU History HD
-http://s2.00x00.es/10347/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Kinorating HD" group-title="Основное",BCU Kinorating HD
-http://s2.00x00.es/10348/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU Romantic HD" group-title="Основное",BCU Romantic HD
-http://s2.00x00.es/10349/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU VHS HD" group-title="Основное",BCU VHS HD
-http://s2.00x00.es/10350/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU СССР HD" group-title="Основное",BCU СССР HD
-http://s2.00x00.es/10351/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="BCU RuSerial HD" group-title="Основное",BCU RuSerial HD
-http://s2.00x00.es/10352/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan" group-title="Основное",CineMan
-http://s2.00x00.es/20972/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Action" group-title="Основное",CineMan Action
-http://s2.00x00.es/20973/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan VHS" group-title="Основное",CineMan VHS
-http://s2.00x00.es/20974/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan РуКино" group-title="Основное",CineMan РуКино
-http://s2.00x00.es/20975/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Top" group-title="Основное",CineMan Top
-http://s2.00x00.es/20976/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Катастрофы" group-title="Основное",CineMan Катастрофы
-http://s2.00x00.es/20977/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Ужасы" group-title="Основное",CineMan Ужасы
-http://s2.00x00.es/20978/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Мелодрама" group-title="Основное",CineMan Мелодрама
-http://s2.00x00.es/20979/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Комедия" group-title="Основное",CineMan Комедия
-http://s2.00x00.es/20980/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Thriller" group-title="Основное",CineMan Thriller
-http://s2.00x00.es/20981/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan MiniSeries" group-title="Основное",CineMan MiniSeries
-http://s2.00x00.es/20982/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Premium" group-title="Основное",CineMan Premium
-http://s2.00x00.es/20983/index.m3u8?token=0C0BB8C458E3
-
-
-
-
-#EXTINF:-1 tvg-name="NEXT Blaze" group-title="Фильмовые-тест",NEXT Blaze
-http://s2.00x00.es/21106/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Volt" group-title="Фильмовые-тест",NEXT Volt
-http://s2.00x00.es/21107/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Spark" group-title="Фильмовые-тест",NEXT Spark
-http://s2.00x00.es/21108/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Mythic" group-title="Фильмовые-тест",NEXT Mythic
-http://s2.00x00.es/21109/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Shadow" group-title="Фильмовые-тест",NEXT Shadow
-http://s2.00x00.es/21110/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Nova" group-title="Фильмовые-тест",NEXT Nova
-http://s2.00x00.es/21111/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Vibe" group-title="Фильмовые-тест",NEXT Vibe
-http://s2.00x00.es/21112/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Aura" group-title="Фильмовые-тест",NEXT Aura
-http://s2.00x00.es/21113/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Venture" group-title="Фильмовые-тест",NEXT Venture
-http://s2.00x00.es/21114/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Epic" group-title="Фильмовые-тест",NEXT Epic
-http://s2.00x00.es/21115/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Horizon" group-title="Фильмовые-тест",NEXT Horizon
-http://s2.00x00.es/21116/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Joy" group-title="Фильмовые-тест",NEXT Joy
-http://s2.00x00.es/21117/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Echo" group-title="Фильмовые-тест",NEXT Echo
-http://s2.00x00.es/21118/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Fusion" group-title="Фильмовые-тест",NEXT Fusion
-http://s2.00x00.es/21119/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Vision" group-title="Фильмовые-тест",NEXT Vision
-http://s2.00x00.es/21120/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Bolt" group-title="Фильмовые-тест",NEXT Bolt
-http://s2.00x00.es/21121/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Pulse" group-title="Фильмовые-тест",NEXT Pulse
-http://s2.00x00.es/21122/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Strike" group-title="Фильмовые-тест",NEXT Strike
-http://s2.00x00.es/21123/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Quest" group-title="Фильмовые-тест",NEXT Quest
-http://s2.00x00.es/21124/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="NEXT Peak" group-title="Фильмовые-тест",NEXT Peak
-http://s2.00x00.es/21125/index.m3u8?token=0C0BB8C458E3
-
 
   
 #EXTINF:-1 tvg-id="KissTV.ro@SD" tvg-logo="https://i.imgur.com/NKfVymH.png" group-title="Музыка",Kiss TV (1080p)
